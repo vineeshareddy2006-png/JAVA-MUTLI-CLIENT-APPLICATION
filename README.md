@@ -1,9 +1,9 @@
 # JAVA-MUTLI-CLIENT-APPLICATION
 Respiratory System (Java)
-Overview
+# Overview
 The Respiratory System is a simple Java console application that provides educational information about the human respiratory system. The program uses a menu-driven interface to display information about respiratory organs, their functions, the breathing process, common diseases, and healthy lifestyle tips.
 
-Features
+# Features
 Menu-driven console application
 Displays respiratory system organs
 Explains the functions of the respiratory system
@@ -34,6 +34,7 @@ Run the program:
 
 java RespiratorySystem
 Sample Menu
+
 ===== Respiratory System =====
 1. Organs
 2. Functions
@@ -56,5 +57,5 @@ Include images of respiratory organs
 Add quizzes for learning
 Store information in a database
 Support multiple languages
-Author
-sravanthi peddi
+# Author
+Dongala vineesha
